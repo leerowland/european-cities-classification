@@ -2,7 +2,7 @@
 
 **MSc Neural Networks & Deep Learning group coursework — 77%**
 
-> This repo contains **Part B** of a two-part assignment (open-ended model/dataset experimentation). Part A (a fixed CIFAR-10 architecture spec) was a separate, more evenly-shared group deliverable and isn't included here — Part B is where individual contribution was clearest and the more interesting work happened.
+> This repo contains **Part B** of a two-part assignment (open-ended model/dataset experimentation). Part A (a fixed CIFAR-10 architecture spec) was a separate, evenly-shared group deliverable and isn't included here — this repo focuses on Part B, where my individual contribution is clearly documented below.
 
 ## The idea
 
